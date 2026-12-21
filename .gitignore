@@ -1,0 +1,22 @@
+# Terraform
+*.tfstate
+*.tfstate.*
+.terraform/
+.terraform.lock.hcl
+*.tfplan
+terraform.tfvars
+
+# Kubernetes
+*.kubeconfig
+kubeconfig
+
+# Secrets
+.env
+*.pem
+*.key
+credentials
+secrets.yaml
+
+# OS
+.DS_Store
+Thumbs.db
